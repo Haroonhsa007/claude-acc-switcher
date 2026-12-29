@@ -1,0 +1,3 @@
+#!/bin/sh
+# Checks the package before anything is pushed. Turn it on once per clone with: npm run hooks
+exec npm run --silent scan

@@ -1,0 +1,351 @@
+[
+  {
+    "id": "fixture-canonical-id",
+    "conversation_id": "fixture-export-alias",
+    "title": "Sanitized public export structure",
+    "create_time": 0,
+    "update_time": 0,
+    "mapping": {
+      "node-01": {
+        "id": "node-01",
+        "message": {
+          "id": "node-01",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 0.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-02",
+        "children": [
+          "node-03"
+        ]
+      },
+      "node-02": {
+        "id": "node-02",
+        "message": null,
+        "parent": null,
+        "children": [
+          "node-01"
+        ]
+      },
+      "node-03": {
+        "id": "node-03",
+        "message": {
+          "id": "node-03",
+          "author": {
+            "role": "system",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": null,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              ""
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-01",
+        "children": [
+          "node-04"
+        ]
+      },
+      "node-04": {
+        "id": "node-04",
+        "message": {
+          "id": "node-04",
+          "author": {
+            "role": "user",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-user-4"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {},
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-03",
+        "children": [
+          "node-05"
+        ]
+      },
+      "node-05": {
+        "id": "node-05",
+        "message": {
+          "id": "node-05",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-assistant-5"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-04",
+        "children": [
+          "node-06"
+        ]
+      },
+      "node-06": {
+        "id": "node-06",
+        "message": {
+          "id": "node-06",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "code",
+            "text": "redacted-nontext"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "fixture-tool",
+          "channel": null
+        },
+        "parent": "node-05",
+        "children": [
+          "node-07"
+        ]
+      },
+      "node-07": {
+        "id": "node-07",
+        "message": {
+          "id": "node-07",
+          "author": {
+            "role": "tool",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-tool-7"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 0.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-06",
+        "children": [
+          "node-08"
+        ]
+      },
+      "node-08": {
+        "id": "node-08",
+        "message": {
+          "id": "node-08",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "code",
+            "text": "redacted-nontext"
+          },
+          "status": "finished_successfully",
+          "end_turn": false,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "fixture-tool",
+          "channel": null
+        },
+        "parent": "node-07",
+        "children": [
+          "node-09"
+        ]
+      },
+      "node-09": {
+        "id": "node-09",
+        "message": {
+          "id": "node-09",
+          "author": {
+            "role": "tool",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-tool-9"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 0.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-08",
+        "children": [
+          "node-10"
+        ]
+      },
+      "node-10": {
+        "id": "node-10",
+        "message": {
+          "id": "node-10",
+          "author": {
+            "role": "tool",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-tool-10"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 0.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-09",
+        "children": [
+          "node-11"
+        ]
+      },
+      "node-11": {
+        "id": "node-11",
+        "message": {
+          "id": "node-11",
+          "author": {
+            "role": "tool",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-tool-11"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": null,
+          "weight": 0.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-10",
+        "children": [
+          "node-12"
+        ]
+      },
+      "node-12": {
+        "id": "node-12",
+        "message": {
+          "id": "node-12",
+          "author": {
+            "role": "assistant",
+            "name": null,
+            "metadata": {}
+          },
+          "create_time": 0,
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "fixture-assistant-12"
+            ]
+          },
+          "status": "finished_successfully",
+          "end_turn": true,
+          "weight": 1.0,
+          "metadata": {
+            "model_slug": "fixture-model"
+          },
+          "recipient": "all",
+          "channel": null
+        },
+        "parent": "node-11",
+        "children": []
+      }
+    },
+    "current_node": "node-12",
+    "moderation_results": [],
+    "plugin_ids": null,
+    "conversation_template_id": null,
+    "gizmo_id": null,
+    "gizmo_type": null,
+    "is_archived": false,
+    "is_starred": false,
+    "safe_urls": [],
+    "default_model_slug": "fixture-model",
+    "conversation_origin": null,
+    "voice": null,
+    "async_status": null,
+    "disabled_tool_ids": []
+  }
+]

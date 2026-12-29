@@ -1,0 +1,54 @@
+# Builds the npm package and scans that exact file for malware.
+# Runs on every push and pull request, and publish.yml requires it to pass before a release.
+name: Malware scan
+on:
+  push:
+  pull_request:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  scan:
+    name: malware scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Build the package
+        run: |
+          mkdir -p "$RUNNER_TEMP/package"
+          npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP/package"
+      - name: Check the package for tampering
+        run: node scripts/check-package.mjs "$RUNNER_TEMP"/package/*.tgz
+      - name: Install ClamAV with current signatures
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clamav
+          sudo systemctl stop clamav-freshclam || true
+          sudo freshclam --quiet
+      - name: Prove that the scanner detects something
+        run: |
+          mkdir "$RUNNER_TEMP/selftest"
+          # The standard harmless antivirus test file, split so this workflow is not flagged itself.
+          printf '%s%s' 'X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-' 'ANTIVIRUS-TEST-FILE!$H+H*' > "$RUNNER_TEMP/selftest/eicar.txt"
+          status=0
+          clamscan --no-summary "$RUNNER_TEMP/selftest" || status=$?
+          if [ "$status" -ne 1 ]; then
+            echo "::error::ClamAV missed its test file (exit code $status), so a clean result would mean nothing."
+            exit 1
+          fi
+      - name: Scan the package and the repository
+        run: clamscan --recursive --infected --exclude-dir='^.*/\.git$' "$RUNNER_TEMP/package" "$GITHUB_WORKSPACE"
+      - name: Keep the scanned package, so a release publishes this exact file
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: npm-package
+          path: ${{ runner.temp }}/package/*.tgz
+          if-no-files-found: error
+          retention-days: 5

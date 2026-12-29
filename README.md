@@ -67,4 +67,35 @@ conversation with the new account, run `claude --continue` in the same folder.
 npm test
 ```
 
-The tests use made-up logins and never touch your real one.
+The tests use made-up logins and never touch your real one. Run `npm run test:package` to verify a local packed installation and both CLI entry points without publishing.
+
+## Contributing
+
+Please check the package for tampering before you push:
+
+```
+npm run scan     # check it now
+npm run hooks    # check it automatically before every push from this copy
+```
+
+GitHub runs the same check on every push and pull request, together with an antivirus scan. A
+release is published only if both pass. If you add a file, or a file needs another part of Node,
+update the lists in `scripts/check-package.mjs` and say why in the pull request.
+
+## Optional portable project context
+
+A separate command, `context-bridge`, builds a Markdown handoff from notes and ChatGPT conversations
+you choose, for use in another AI tool or account. It never overwrites a file, makes no network
+requests, and does not touch your logins or change how `claude-acc` works.
+
+It is not in npm release 0.1.0. Until a newer release includes it, run it from a copy of this
+repository:
+
+```
+node bin/context-bridge.js template --out project-context.md
+node bin/context-bridge.js pack --note project-context.md --out handoff.md
+```
+
+Treat everything it imports as untrusted reference material, and read the result before you share
+it. See [the context bridge guide](docs/context-bridge.md) for export formats, limits and
+troubleshooting.

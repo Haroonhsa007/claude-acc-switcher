@@ -1,0 +1,2 @@
+# Git for Windows must not add carriage returns to shell scripts.
+.githooks/* text eol=lf

@@ -1,0 +1,119 @@
+[
+ {
+  "id": "synthetic-dup-a",
+  "title": "First synthetic record",
+  "current_node": "only",
+  "mapping": {
+   "only": {
+    "id": "only",
+    "parent": null,
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "First synthetic record"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-dup-a",
+  "title": "Same id as record 1",
+  "current_node": "only",
+  "mapping": {
+   "only": {
+    "id": "only",
+    "parent": null,
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Same id as record 1"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-dup-b",
+  "conversation_id": "synthetic-dup-shared",
+  "title": "Synthetic record with an alias",
+  "current_node": "only",
+  "mapping": {
+   "only": {
+    "id": "only",
+    "parent": null,
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Synthetic record with an alias"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "conversation_id": "synthetic-dup-shared",
+  "title": "Alias of record 3 used as the only ID",
+  "current_node": "only",
+  "mapping": {
+   "only": {
+    "id": "only",
+    "parent": null,
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Alias of record 3 used as the only ID"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-dup-c",
+  "conversation_id": "synthetic-dup-c",
+  "title": "Both ID fields equal in one record is valid",
+  "current_node": "only",
+  "mapping": {
+   "only": {
+    "id": "only",
+    "parent": null,
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Both ID fields equal in one record is valid"
+      ]
+     }
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,1045 @@
+[
+ {
+  "id": "CONTENT-CANARY-control",
+  "title": "CONTENT-CANARY control",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ null,
+ [
+  "CONTENT-CANARY"
+ ],
+ {
+  "title": "CONTENT-CANARY no-id",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": 7,
+  "title": "CONTENT-CANARY numeric-id",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-blank-alias",
+  "title": "CONTENT-CANARY blank-alias",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  },
+  "conversation_id": " "
+ },
+ {
+  "id": "CONTENT-CANARY-mapping-array",
+  "title": "CONTENT-CANARY mapping-array",
+  "current_node": "reply",
+  "mapping": [
+   "CONTENT-CANARY"
+  ]
+ },
+ {
+  "id": "CONTENT-CANARY-mapping-empty",
+  "title": "CONTENT-CANARY mapping-empty",
+  "current_node": "reply",
+  "mapping": {}
+ },
+ {
+  "id": "CONTENT-CANARY-no-current-node",
+  "title": "CONTENT-CANARY no-current-node",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-unknown-current-node",
+  "title": "CONTENT-CANARY unknown-current-node",
+  "current_node": "CONTENT-CANARY-missing",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-object-title",
+  "title": {
+   "text": "CONTENT-CANARY"
+  },
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-null-node",
+  "title": "CONTENT-CANARY null-node",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": null
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-node-id-mismatch",
+  "title": "CONTENT-CANARY node-id-mismatch",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "CONTENT-CANARY-other",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-no-parent-field",
+  "title": "CONTENT-CANARY no-parent-field",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-unknown-parent",
+  "title": "CONTENT-CANARY unknown-parent",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "CONTENT-CANARY-missing",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-numeric-parent",
+  "title": "CONTENT-CANARY numeric-parent",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": 0,
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-children-not-array",
+  "title": "CONTENT-CANARY children-not-array",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": {
+     "reply": true
+    },
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-duplicate-child",
+  "title": "CONTENT-CANARY duplicate-child",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply",
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-unknown-child",
+  "title": "CONTENT-CANARY unknown-child",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply",
+     "CONTENT-CANARY-missing"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-child-of-another-parent",
+  "title": "CONTENT-CANARY child-of-another-parent",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask",
+     "reply"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-child-not-listed",
+  "title": "CONTENT-CANARY child-not-listed",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-self-parent",
+  "title": "CONTENT-CANARY self-parent",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "parent": "reply",
+    "message": null
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-active-cycle",
+  "title": "CONTENT-CANARY active-cycle",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": "reply",
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [
+     "root"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-detached-cycle",
+  "title": "CONTENT-CANARY detached-cycle",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   },
+   "loopA": {
+    "parent": "loopB",
+    "message": null
+   },
+   "loopB": {
+    "parent": "loopA",
+    "message": null
+   }
+  }
+ },
+ {
+  "id": "CONTENT-CANARY-two-roots",
+  "title": "CONTENT-CANARY two-roots",
+  "current_node": "reply",
+  "mapping": {
+   "root": {
+    "id": "root",
+    "parent": null,
+    "children": [
+     "ask"
+    ],
+    "message": null
+   },
+   "ask": {
+    "id": "ask",
+    "parent": "root",
+    "children": [
+     "reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY question"
+      ]
+     }
+    }
+   },
+   "reply": {
+    "id": "reply",
+    "parent": "ask",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY answer"
+      ]
+     }
+    }
+   },
+   "extra": {
+    "parent": null,
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "CONTENT-CANARY extra"
+      ]
+     }
+    }
+   }
+  }
+ }
+]
