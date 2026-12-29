@@ -1,6 +1,6 @@
 {
   "name": "@haroonhsa1234/acc-switch",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Switch between your own Claude Code accounts without logging in again",
   "type": "module",
   "bin": {
