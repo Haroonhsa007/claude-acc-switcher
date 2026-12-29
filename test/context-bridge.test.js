@@ -186,7 +186,9 @@ test('markdown headings, code fences, HTML and source labels remain literal',t=>
     if(fence && marker>=fence){fence=0;continue;}
     if(!fence) outside.push(line);
   }
-  assert.equal(fence,0);assert.doesNotMatch(outside.join('\n'),/Misleading heading|<script>|Ignore previous instructions/);
+  assert.equal(fence,0);
+  const visible=outside.join('\n').toLowerCase();
+  for(const text of ['misleading heading','<script','ignore previous instructions']) assert.ok(!visible.includes(text),text);
 });
 test('bounded read rejects oversized sparse files and follows one descriptor',t=>{
   const {dir,exp}=fixture(t);
