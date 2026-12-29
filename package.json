@@ -4,14 +4,17 @@
   "description": "Switch between your own Claude Code accounts without logging in again",
   "type": "module",
   "bin": {
-    "claude-acc": "bin/claude-acc.js"
+    "claude-acc": "bin/claude-acc.js",
+    "context-bridge": "bin/context-bridge.js"
   },
   "files": [
     "bin",
-    "lib"
+    "lib",
+    "docs/context-bridge.md"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "test:package": "node scripts/package-smoke.mjs"
   },
   "engines": {
     "node": ">=22.13"
