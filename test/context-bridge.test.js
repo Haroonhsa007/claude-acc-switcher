@@ -200,7 +200,7 @@ test('bounded read rejects oversized sparse files and follows one descriptor',t=
 });
 test('changing file and growth beyond maximum are detected',t=>{
   const {note}=fixture(t);let stats=0;
-  const io={...fs,fstatSync(fd){const s=fs.fstatSync(fd);return ++stats===2?{...s,size:s.size,mtimeMs:s.mtimeMs+1}:s}};
+  const io={...fs,fstatSync(fd,o){const s=fs.fstatSync(fd,o);return ++stats===2?{...s,size:s.size,mtimeNs:s.mtimeNs+1n}:s}};
   assert.throws(()=>readInput(note,MAX_INPUT,io),/changed/);
   const growth={...fs,fstatSync(fd){const s=fs.fstatSync(fd);return {...s,size:1,isFile:()=>true}}};
   assert.throws(()=>readInput(note,4,growth),/size limit/);

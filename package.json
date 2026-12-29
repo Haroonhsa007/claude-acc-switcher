@@ -13,8 +13,12 @@
     "docs/context-bridge.md"
   ],
   "scripts": {
+    "lint": "node scripts/lint.mjs",
     "test": "node --test",
-    "test:package": "node scripts/package-smoke.mjs"
+    "test:package": "node scripts/package-smoke.mjs",
+    "scan": "node scripts/check-package.mjs",
+    "hooks": "git config core.hooksPath .githooks",
+    "prepublishOnly": "npm run scan"
   },
   "engines": {
     "node": ">=22.13"

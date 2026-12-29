@@ -1,0 +1,387 @@
+[
+ {
+  "id": "synthetic-full",
+  "conversation_id": "synthetic-full-alias",
+  "title": "Synthetic full structure",
+  "create_time": 1000000000,
+  "update_time": 1000000100,
+  "is_archived": false,
+  "current_node": "full-reply-new",
+  "mapping": {
+   "full-root": {
+    "id": "full-root",
+    "parent": null,
+    "children": [
+     "full-system"
+    ],
+    "message": null
+   },
+   "full-system": {
+    "id": "full-system",
+    "parent": "full-root",
+    "children": [
+     "full-user"
+    ],
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "synthetic excluded system text"
+      ]
+     },
+     "metadata": {
+      "is_visually_hidden_from_conversation": true
+     }
+    }
+   },
+   "full-user": {
+    "id": "full-user",
+    "parent": "full-system",
+    "children": [
+     "full-reply-old",
+     "full-reply-new"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Synthetic question one"
+      ]
+     },
+     "metadata": {},
+     "recipient": "all",
+     "status": "finished_successfully"
+    }
+   },
+   "full-reply-old": {
+    "id": "full-reply-old",
+    "parent": "full-user",
+    "children": [
+     "full-old-followup"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "synthetic excluded inactive reply"
+      ]
+     }
+    }
+   },
+   "full-old-followup": {
+    "id": "full-old-followup",
+    "parent": "full-reply-old",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "synthetic excluded inactive follow-up"
+      ]
+     }
+    }
+   },
+   "full-reply-new": {
+    "id": "full-reply-new",
+    "parent": "full-user",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Synthetic answer one"
+      ]
+     },
+     "metadata": {},
+     "recipient": "all",
+     "channel": "final",
+     "end_turn": true
+    }
+   }
+  }
+ },
+ {
+  "conversation_id": "synthetic-minimal",
+  "current_node": "min-reply",
+  "mapping": {
+   "min-reply": {
+    "parent": "min-user",
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Synthetic minimal answer"
+      ]
+     }
+    }
+   },
+   "min-user": {
+    "parent": null,
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "Synthetic minimal question"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-object-parts",
+  "title": null,
+  "current_node": "obj-reply",
+  "mapping": {
+   "obj-user": {
+    "id": "obj-user",
+    "parent": null,
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "String part",
+       {
+        "content_type": "text",
+        "text": "Object part by content_type"
+       },
+       {
+        "type": "text",
+        "text": "Object part by type"
+       }
+      ]
+     },
+     "recipient": null,
+     "channel": null,
+     "metadata": null
+    }
+   },
+   "obj-reply": {
+    "parent": "obj-user",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       {
+        "content_type": "text",
+        "type": "text",
+        "text": "Object-only answer"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-multimodal",
+  "title": "Synthetic multimodal",
+  "current_node": "mm-video",
+  "mapping": {
+   "mm-user": {
+    "id": "mm-user",
+    "parent": null,
+    "children": [
+     "mm-reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "multimodal_text",
+      "parts": [
+       {
+        "content_type": "image_asset_pointer",
+        "asset_pointer": "synthetic-excluded-asset",
+        "width": 1,
+        "height": 1
+       },
+       "Describe the synthetic picture",
+       {
+        "content_type": "audio_transcription",
+        "text": "synthetic excluded transcription"
+       }
+      ]
+     }
+    }
+   },
+   "mm-reply": {
+    "id": "mm-reply",
+    "parent": "mm-user",
+    "children": [
+     "mm-tool"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "A synthetic square"
+      ]
+     }
+    }
+   },
+   "mm-tool": {
+    "id": "mm-tool",
+    "parent": "mm-reply",
+    "children": [
+     "mm-code"
+    ],
+    "message": {
+     "author": {
+      "role": "tool"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       "synthetic excluded tool output"
+      ]
+     }
+    }
+   },
+   "mm-code": {
+    "id": "mm-code",
+    "parent": "mm-tool",
+    "children": [
+     "mm-image"
+    ],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "recipient": "synthetic.tool",
+     "content": {
+      "content_type": "code",
+      "text": "synthetic excluded tool call"
+     }
+    }
+   },
+   "mm-image": {
+    "id": "mm-image",
+    "parent": "mm-code",
+    "children": [
+     "mm-video"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "multimodal_text",
+      "parts": [
+       {
+        "content_type": "image_asset_pointer",
+        "asset_pointer": "synthetic-excluded-asset-2"
+       }
+      ]
+     }
+    }
+   },
+   "mm-video": {
+    "id": "mm-video",
+    "parent": "mm-image",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "synthetic_future_type",
+      "text": "synthetic excluded future content"
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-empty",
+  "title": "",
+  "current_node": "empty-reply",
+  "mapping": {
+   "empty-root": {
+    "id": "empty-root",
+    "parent": null,
+    "children": [
+     "empty-user"
+    ],
+    "message": null
+   },
+   "empty-user": {
+    "id": "empty-user",
+    "parent": "empty-root",
+    "children": [
+     "empty-reply"
+    ],
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": [
+       ""
+      ]
+     }
+    }
+   },
+   "empty-reply": {
+    "id": "empty-reply",
+    "parent": "empty-user",
+    "children": [],
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "content_type": "text",
+      "parts": []
+     }
+    }
+   }
+  }
+ },
+ {
+  "id": "synthetic-no-messages",
+  "title": "Synthetic placeholder only",
+  "current_node": "none-root",
+  "mapping": {
+   "none-root": {
+    "id": "none-root",
+    "parent": null,
+    "children": [],
+    "message": null
+   }
+  }
+ }
+]
